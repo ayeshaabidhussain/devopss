@@ -4,56 +4,101 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
+    <title>Home Page</title>
 
     <style>
         body {
-            font-family: Arial;
+            font-family: Arial, sans-serif;
             text-align: center;
-            background-color: #f2f2f2;
+            background-color: #fff0f5;
+            margin: 0;
         }
 
-        h1 {
-            color: darkblue;
+        header {
+            background-color: #d979a0;
+            color: white;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: white;
+            margin: 40px auto;
+            padding: 30px;
+            width: 75%;
+            border-radius: 12px;
+        }
+
+        h1, h2 {
+            color: #b94f7c;
+        }
+
+        p {
+            color: #666;
+            font-size: 17px;
         }
 
         img {
             width: 400px;
+            max-width: 100%;
             border-radius: 10px;
+            margin: 10px;
         }
 
         button {
-            background-color: blue;
+            background-color: #d979a0;
             color: white;
-            padding: 10px 20px;
+            padding: 12px 30px;
             border: none;
-            border-radius: 5px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #b94f7c;
+        }
+
+        a {
+            text-decoration: none;
         }
     </style>
 </head>
+
 <body>
 
-    <h1>Welcome to Our Website</h1>
+    <header>
+        <h2>My Website</h2>
+    </header>
 
-    <p>This is our Home Page.</p>
+    <div class="container">
 
-    <h2>Our Learning Graph</h2>
+        <h1>Welcome to Our Home Page</h1>
 
-    <img src="https://quickchart.io/chart?c={type:'bar',data:{labels:['HTML','CSS','JavaScript'],datasets:[{data:[80,60,90]}]}}"
-         alt="Graph">
+        <p>We are happy to have you here. Explore our website!</p>
 
-    <h2>Explore Our Website</h2>
+        <h2>Our Learning Graph</h2>
 
-    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
-         alt="Computer">
+        <img src="https://quickchart.io/chart?c={type:'bar',data:{labels:['HTML','CSS','JavaScript'],datasets:[{label:'Progress',data:[80,60,90]}]}}"
+             alt="Learning Graph">
 
-    <br><br>
+        <h2>Explore Our Website</h2>
 
-    <button>Get Started</button>
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+             alt="Computer">
 
-    <br><br>
+        <br><br>
 
-    <a href="index.html">Home</a>
+        <button onclick="alert('Welcome to our Home Page!')">
+            Get Started
+        </button>
+
+        <br><br><br>
+
+        <a href="index.html">
+            <button>Back to Index</button>
+        </a>
+
+    </div>
 
 </body>
 </html>

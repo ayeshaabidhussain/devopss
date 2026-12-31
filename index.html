@@ -4,55 +4,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>index Page</title>
+    <title>Index Page</title>
 
     <style>
         body {
-            font-family: Arial;
+            font-family: Arial, sans-serif;
             text-align: center;
-            background-color: #f2f2f2;
+            background-color: #fff0f5;
+            margin: 0;
+        }
+
+        header {
+            background-color: #d979a0;
+            color: white;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: white;
+            margin: 50px auto;
+            padding: 30px;
+            width: 70%;
+            border-radius: 12px;
         }
 
         h1 {
-            color: darkblue;
+            color: #b94f7c;
+        }
+
+        p {
+            color: #666;
+            font-size: 17px;
         }
 
         img {
             width: 400px;
+            max-width: 100%;
             border-radius: 10px;
         }
 
         button {
-            background-color: blue;
+            background-color: #d979a0;
             color: white;
-            padding: 10px 20px;
+            padding: 12px 30px;
             border: none;
-            border-radius: 5px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
         }
 
-        a {
-            color: blue;
+        button:hover {
+            background-color: #b94f7c;
         }
     </style>
 </head>
+
 <body>
 
-    <h1>Welcome to Our Index Page</h1>
+    <header>
+        <h2>My Website</h2>
+    </header>
 
-    <p>Welcome to our website. Explore and learn new things.</p>
+    <div class="container">
 
-    <h2>Our Website</h2>
+        <h1>Welcome to Our Website</h1>
 
-    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
-         alt="Computer">
+        <p>Explore our website and discover something new.</p>
 
-    <br><br>
+        <h2>Our Website</h2>
 
-    <button>Get Started</button>
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+             alt="Computer">
 
-    <br><br>
+        <br><br>
 
-    <a href="home.html">Home</a>
+        <a href="home.html">
+            <button>Get Started</button>
+        </a>
+
+    </div>
 
 </body>
 </html>
