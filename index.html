@@ -1,58 +1,69 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>index Page</title>
-
-    <style>
-        body {
-            font-family: Arial;
-            text-align: center;
-            background-color: #f2f2f2;
-        }
-
-        h1 {
-            color: darkblue;
-        }
-
-        img {
-            width: 400px;
-            border-radius: 10px;
-        }
-
-        button {
-            background-color: blue;
-            color: white;
-            padding: 10px 20px;
-            border: none;
-            border-radius: 5px;
-        }
-
-        a {
-            color: blue;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bloom Studio creates thoughtful digital experiences and modern websites.">
+  <title>Bloom Studio | Welcome</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">b.</span> bloom<span>studio</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a class="active" href="index.html">Index</a>
+      <a href="home.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a class="nav-cta" href="contact.html">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
 
-    <h1>Welcome to Our Index Page</h1>
+  <main>
+    <section class="entry-hero">
+      <div class="entry-copy reveal">
+        <p class="eyebrow"><span></span> A LITTLE SPACE FOR BIG IDEAS</p>
+        <h1>Make your next<br><em>good idea</em> happen.</h1>
+        <p class="lead">A thoughtful digital studio for clear ideas, beautiful design and websites that feel as good as they work.</p>
+        <div class="actions">
+          <a class="button button-dark" href="home.html">Explore the website <span>↗</span></a>
+          <a class="text-link" href="services.html">See what we do <span>→</span></a>
+        </div>
+        <div class="entry-note"><span class="note-star">✳</span><span>Thoughtful by design.<br>Made to move you forward.</span></div>
+      </div>
+      <div class="entry-art reveal">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-card">
+          <div class="art-top"><span>THE CREATIVE EDIT</span><span>01 / 04</span></div>
+          <div class="art-shape"><span class="shape-letter">b</span><span class="shape-spark">✳</span></div>
+          <div class="art-bottom"><strong>Ideas, meet<br>possibility.</strong><span>EST. 2026<br>ONLINE STUDIO</span></div>
+        </div>
+        <span class="floating-tag tag-top">DESIGN WITH INTENTION</span>
+        <span class="floating-tag tag-bottom">GOOD THINGS GROW HERE ✳</span>
+      </div>
+    </section>
+    <section class="entry-strip">
+      <span>DESIGN</span><i>✳</i><span>STRATEGY</span><i>✳</i><span>DEVELOPMENT</span><i>✳</i><span>GOOD IDEAS</span>
+    </section>
+    <section class="intro-section section-wrap reveal">
+      <p class="eyebrow">A WARM WELCOME</p>
+      <h2>Not just another website.<br><em>A better way to show up.</em></h2>
+      <p class="section-copy">Explore our little corner of the internet, discover the services we offer, and get in touch when you're ready to make something meaningful.</p>
+      <a class="text-link" href="home.html">Come on in <span>→</span></a>
+    </section>
+  </main>
 
-    <p>Welcome to our website. Explore and learn new things.</p>
-
-    <h2>Our Website</h2>
-
-    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
-         alt="Computer">
-
-    <br><br>
-
-    <button>Get Started</button>
-
-    <br><br>
-
-    <a href="home.html">Home</a>
-
+  <footer class="footer">
+    <a class="brand brand-light" href="index.html"><span class="brand-mark">b.</span> bloom<span>studio</span></a>
+    <p>Small details. Thoughtful work. Better digital experiences.</p>
+    <div class="footer-links"><a href="home.html">Home</a><a href="services.html">Services</a><a href="contact.html">Contact</a></div>
+    <small>© 2026 Bloom Studio. Made with care.</small>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
